@@ -175,7 +175,7 @@ graph TD
 - **功能**: 四方向运动预警显示
 - **触发条件**: 象限内运动物体超过阈值(30%)
 - **效果**: 高亮方向图标 + 蜂鸣器报警
-
+![效果展示图](https://github.com/YinYiping-EE/LD06-Lidar-Parse-Library/blob/main/屏幕设计图.jpg)
 ## 使用示例
 
 ### 基本集成示例
