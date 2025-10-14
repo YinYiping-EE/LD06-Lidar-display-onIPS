@@ -1,5 +1,5 @@
 # 雷达显示模块 (Radar Display Module)
-![效果展示图]([https://github.com/YinYiping-EE/LD06-Lidar-Parse-Library/blob/main/QQ_1759829876788.png](https://github.com/YinYiping-EE/PocketLidar-Mapper-onIPS-microchip/blob/main/IMG_20251005_195025.jpg))
+![效果展示图](https://github.com/YinYiping-EE/PocketLidar-Mapper-onIPS-microchip/blob/main/IMG_20251005_195025.jpg)
 ## 模块概述
 本工程由雷达解算和雷达显示两大核心模块组成，本文档仅介绍显示模块，解算的介绍参见https://github.com/YinYiping-EE/LD06-Lidar-Parse-Library
 雷达显示模块是一个用于激光雷达数据可视化的嵌入式C语言模块，主要功能是将极坐标雷达数据转换为直角坐标并在屏幕上显示，支持多种显示模式和运动物体检测。
